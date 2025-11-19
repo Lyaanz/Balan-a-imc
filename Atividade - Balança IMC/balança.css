@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+main.pai {
+    background: rgb(202, 157, 157);
+    padding: 20px;
+    border-radius: 10px;
+    width: 37%;
+}
+main h1{
+    margin-bottom: 20px;
+}
+
+main .filho {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.filho label, .filho input {
+    width: 100%;
+}
+
+.filho input {
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+}
+input:focus {
+    outline: none;
+}
+
+.filho .calculo {
+    width: fit-content;
+    margin: 0 auto;
+    padding: 5px;
+    border-radius: 5px;
+    border: none;
+    background: rgb(231, 135, 135);
+    cursor: pointer;
+}
+.calculo:hover {
+    background: rgb(218, 195, 195);;
+}
+p#resultado {
+    width: 100%;
+    text-align: center;
+    background-color: rgb(151, 136, 136);
+    font-weight: 800;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+#resultado.none {
+    display: none;
+}
